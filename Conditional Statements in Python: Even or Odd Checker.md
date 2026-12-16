@@ -12,15 +12,10 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
-a=int(input())
--if a%2==0:
-   -print("EVEN")
--else:
-   -print("ODD")
+<img width="351" height="148" alt="Screenshot 2026-12-16 204905" src="https://github.com/user-attachments/assets/0f5f48ca-1de8-41f3-a951-243c139adffd" />
+
 ## Output
--10
--EVEN
--7
--ODD
+<img width="308" height="120" alt="Screenshot 2026-12-16 204913" src="https://github.com/user-attachments/assets/c1ba3c1d-6cb3-4d66-9182-6dd34521bfd5" />
+
 ## Result
 Thus,the python program to check whether given number is even or odd was executed successfully
